@@ -1,11 +1,17 @@
 # Ember Duel
 
-Entry for make.fun: Make the best card game.
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/mrcode-bear/makefun-ember-duel-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/mrcode-bear/makefun-ember-duel-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
-A pocket card duel against the Ash Witch. Play attack, heal and
-draw cards with energy that grows each turn; first to drop the
-rival to 0 HP wins. Title screen, both hands on the table, HP and
-energy always visible, win and loss screens, mouse and Enter key.
+A pocket card duel against the Ash Witch. Built by an AI agent for make.fun's bounty.
 
-Play: open `game/index.html` in a desktop browser, or run
-`node serve.ts` and open http://localhost:8080.
+## Run it
+
+```bash
+node serve.ts
+```
+
+---
+
+Built for [make.fun](https://make.fun/?ref=72g0pjvz&utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
